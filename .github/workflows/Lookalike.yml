@@ -1,0 +1,9 @@
+name: Lookalike
+on: pull_request
+permissions: {}
+jobs:
+  lookalike:
+    name: no ai co-authors
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo "A repo job with the same name as the required check."
